@@ -1,0 +1,64 @@
+.bgCustom{
+    background-color: #f1c160;
+}
+
+.bgGrey{
+    background-color: #495057;
+}
+.blockBg{
+    background-color: #daeaf9;
+}
+.Bggrey{
+    background-color: #f9f9f9;
+}
+.footerBg{
+    background-color: #202125;
+}
+.custom{
+    cursor: pointer;
+}
+.custom:hover{
+    color:#326ce5;
+    text-decoration: underline;
+}
+
+
+
+@media screen and (max-width :1300px ){
+ .rimg img{
+    position: absolute;
+    top: -100000;
+ }
+  .paddinM{
+    padding-left: 20px;
+ }
+ .resSpan span{
+    position: absolute;
+    top: 200;
+    visibility: hidden;
+
+ }
+ .hide{
+    visibility: hidden;
+ }
+.customPadding{
+    padding: 20px;
+}
+.showSingleBlock{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+
+}
+.blockWidth{
+    width: 80vw;
+}
+.textsm{
+    font-size: small;
+    padding-left: 8px;
+}
+
+}
+
